@@ -5,11 +5,6 @@
 `git clone https://github.com/YGG1209/hand-eye-calibration.git`
 
 - Install required dependencies
-
-`numpy
- 
- scipy
- 
- time
-
- cv2`
+  ```bash
+  pip install numpy
+  ```
