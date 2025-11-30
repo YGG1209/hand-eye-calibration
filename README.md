@@ -9,5 +9,5 @@
   ```bash
   pip install -r requirements.txt
   ```
-**Other devices**
--
+  **Other devices**
+  -
