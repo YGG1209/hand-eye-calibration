@@ -6,5 +6,8 @@
 
 - Install required dependencies
   ```bash
-  pip install numpy
+  pip install -r requirements.txt
   ```
+
+**Other devices**
+-
