@@ -9,5 +9,4 @@
   ```bash
   pip install -r requirements.txt
   ```
-  **Other devices**
-  -
+**UR5 and realsense D435i**
